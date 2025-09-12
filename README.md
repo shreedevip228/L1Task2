@@ -1,41 +1,41 @@
-# Level 2 – Task 1: Responsive Web Design with Flexbox & Grid  
+# Level 1 – Task 2: Landing Page Project  
 
 This project was built as part of my internship with **Codveda Technologies**.  
-It focuses on creating a visually engaging and fully responsive webpage using modern CSS layout techniques.
+It focuses on creating a modern, responsive **Landing Page** using semantic HTML and CSS.
 
+---
 
 ## 📑 Project Overview  
-- **Responsive Webpage** built with HTML & CSS  
-- **CSS Flexbox** for alignment and spacing  
-- **CSS Grid** for structured layouts  
-- Includes:
-  - Hero Section  
-  - Sticky Navigation Bar  
-  - Responsive Card Galleries  
-  - Embedded Video Section  
-  - Contact Form  
+- Designed and structured a **modern landing page** using **semantic HTML**.  
+- Styled for **user experience (UX)** and **responsive design** using CSS and media queries.  
+- Deployed live on **Vercel**.  
 
+---
 
 ## 🎯 Features  
-- Fully responsive across **desktop, tablet, and mobile**  
-- Clean, modern design following best practices  
-- Semantic HTML structure  
-- Media queries for adaptive layout  
+- Clean and professional landing page layout  
+- Responsive design across desktop, tablet, and mobile  
+- Semantic HTML for better SEO & accessibility  
+- Modern CSS styling  
+
+---
 
 ## 🚀 Live Demo & Repository  
-- **Live Demo:** [https://lnkd.in/gkEZ5aBG](https://lnkd.in/gkEZ5aBG)  
-- **GitHub Repository:** [https://lnkd.in/g5x6wk2H](https://lnkd.in/g5x6wk2H)  
+- **Live Demo:** [https://lnkd.in/gAyzN_UP](https://lnkd.in/gAyzN_UP)  
+- **GitHub Repository:** [https://lnkd.in/ghB_Uhec](https://lnkd.in/ghB_Uhec)  
 
+---
 
 ## 🛠️ Technologies Used  
 - HTML5  
-- CSS3 (Flexbox & Grid)  
+- CSS3  
 - Media Queries  
 - Vercel for Deployment  
 
+---
 
 ## 📹 Demo Video  
-_A short video demo showcasing the responsive behavior and layout flow is attached with the project._
+_A quick walkthrough showing layout, responsiveness, and features is attached with the project._
 
 ---
 
